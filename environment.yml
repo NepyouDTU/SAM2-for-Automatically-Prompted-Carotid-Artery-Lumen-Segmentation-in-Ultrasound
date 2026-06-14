@@ -1,0 +1,24 @@
+name: cubs-lumen-segmentation
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pillow
+  - scikit-image
+  - scikit-learn
+  - opencv
+  - ipython
+  - jupyter
+  - pytorch
+  - torchvision
+  - pip:
+      - albumentations>=1.4.0
+      - pytesseract>=0.3.10
+      - segmentation-models-pytorch

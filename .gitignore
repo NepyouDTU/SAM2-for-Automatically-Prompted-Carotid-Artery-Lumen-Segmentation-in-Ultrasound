@@ -1,0 +1,43 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Model checkpoints and generated weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Generated experiment outputs and non-CUBS/private data
+sam2-main/checkpoints/
+!sam2-main/checkpoints/
+!sam2-main/checkpoints/README.md
+sam2-main/notebooks/images/clinical_data/
+sam2-main/notebooks/images/CUBS_SORTED_AUGMENTED/
+sam2-main/notebooks/SEGMENTATIONS/masks_png_augmented/
+sam2-main/notebooks/model_runs/
+!sam2-main/notebooks/model_runs/
+!sam2-main/notebooks/model_runs/README.md
+sam2-main/notebooks/tuned_model/
+sam2-main/notebooks/videos/
+sam2-main/notebooks/Pictures/
+Models_trained/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Logs and temporary files
+*.log
+tmp/
+temp/

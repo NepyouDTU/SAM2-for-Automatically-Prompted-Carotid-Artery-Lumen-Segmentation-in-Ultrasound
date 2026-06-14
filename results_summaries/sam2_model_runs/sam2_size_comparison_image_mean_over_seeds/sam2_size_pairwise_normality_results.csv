@@ -1,0 +1,31 @@
+model_a,model_b,metric,metric_column,n_image_pairs,distribution_checked,shapiro_w,shapiro_p,normal_at_alpha_0.05
+SAM2 Base+,SAM2 Large,Dice,dice,95,paired image-level differences,0.9180961351706811,1.785104886704203e-05,False
+SAM2 Base+,SAM2 Large,IoU,iou_x_columns,95,paired image-level differences,0.9212828130706909,2.6063567122057084e-05,False
+SAM2 Base+,SAM2 Large,NSD,nsd,95,paired image-level differences,0.8973489637566305,1.8007870238881846e-06,False
+SAM2 Base+,SAM2 Large,HD95,hd95,95,paired image-level differences,0.8718257920269614,1.4927734239164823e-07,False
+SAM2 Base+,SAM2 Large,BCE,bce_x_columns,95,paired image-level differences,0.9238628968823615,3.5612225451418714e-05,False
+SAM2 Base+,SAM2 Tiny,Dice,dice,95,paired image-level differences,0.9621405719429613,0.007619693131114967,False
+SAM2 Base+,SAM2 Tiny,IoU,iou_x_columns,95,paired image-level differences,0.9645844941877375,0.011332837634941093,False
+SAM2 Base+,SAM2 Tiny,NSD,nsd,95,paired image-level differences,0.9506068442398938,0.0012852528260252362,False
+SAM2 Base+,SAM2 Tiny,HD95,hd95,95,paired image-level differences,0.8886272348206645,7.414145694229672e-07,False
+SAM2 Base+,SAM2 Tiny,BCE,bce_x_columns,95,paired image-level differences,0.9002169208307068,2.4333016901113205e-06,False
+SAM2 Base+,SAM2 Tiny Decoder-Only,Dice,dice,95,paired image-level differences,0.9739736723437598,0.05506647588392167,True
+SAM2 Base+,SAM2 Tiny Decoder-Only,IoU,iou_x_columns,95,paired image-level differences,0.9748969572663924,0.06454570201148561,True
+SAM2 Base+,SAM2 Tiny Decoder-Only,NSD,nsd,95,paired image-level differences,0.954066646478365,0.0021567923686513215,False
+SAM2 Base+,SAM2 Tiny Decoder-Only,HD95,hd95,95,paired image-level differences,0.898310587454997,1.9909845463332894e-06,False
+SAM2 Base+,SAM2 Tiny Decoder-Only,BCE,bce_x_columns,95,paired image-level differences,0.9212627367003852,2.600086637588571e-05,False
+SAM2 Large,SAM2 Tiny,Dice,dice,95,paired image-level differences,0.9738077594795228,0.0535187348669695,True
+SAM2 Large,SAM2 Tiny,IoU,iou_x_columns,95,paired image-level differences,0.9745150072270606,0.060438939712243234,True
+SAM2 Large,SAM2 Tiny,NSD,nsd,95,paired image-level differences,0.9374107561758943,0.00020104526586568275,False
+SAM2 Large,SAM2 Tiny,HD95,hd95,95,paired image-level differences,0.8760997001468986,2.2167327036721713e-07,False
+SAM2 Large,SAM2 Tiny,BCE,bce_x_columns,95,paired image-level differences,0.9209684395432877,2.5099760607142267e-05,False
+SAM2 Large,SAM2 Tiny Decoder-Only,Dice,dice,95,paired image-level differences,0.9581591784453164,0.004050440686408846,False
+SAM2 Large,SAM2 Tiny Decoder-Only,IoU,iou_x_columns,95,paired image-level differences,0.9581744838079911,0.004060147625478158,False
+SAM2 Large,SAM2 Tiny Decoder-Only,NSD,nsd,95,paired image-level differences,0.9474085385899784,0.0008060481381947583,False
+SAM2 Large,SAM2 Tiny Decoder-Only,HD95,hd95,95,paired image-level differences,0.8601580178574348,5.272167169456343e-08,False
+SAM2 Large,SAM2 Tiny Decoder-Only,BCE,bce_x_columns,95,paired image-level differences,0.9214654391170184,2.664129784441572e-05,False
+SAM2 Tiny,SAM2 Tiny Decoder-Only,Dice,dice,95,paired image-level differences,0.9573617605341966,0.003576897141506109,False
+SAM2 Tiny,SAM2 Tiny Decoder-Only,IoU,iou_x_columns,95,paired image-level differences,0.9574151938812309,0.003606736972864065,False
+SAM2 Tiny,SAM2 Tiny Decoder-Only,NSD,nsd,95,paired image-level differences,0.9165367462657671,1.4873914886091183e-05,False
+SAM2 Tiny,SAM2 Tiny Decoder-Only,HD95,hd95,95,paired image-level differences,0.9544104982472585,0.0022723636611581706,False
+SAM2 Tiny,SAM2 Tiny Decoder-Only,BCE,bce_x_columns,95,paired image-level differences,0.930431125968553,8.07831282388719e-05,False

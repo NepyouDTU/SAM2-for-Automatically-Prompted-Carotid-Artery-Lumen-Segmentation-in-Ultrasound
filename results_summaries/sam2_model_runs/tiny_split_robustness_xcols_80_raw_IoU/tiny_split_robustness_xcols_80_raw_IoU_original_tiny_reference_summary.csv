@@ -1,0 +1,2 @@
+run_tag,split_seed,training_seed,checkpoint_path,last_step,training_runtime_minutes,n_test_images,n_successful,n_failed,dice_mean,dice_std,iou_x_columns_mean,iou_x_columns_std,nsd_mean,nsd_std,hd95_mean,hd95_std,bce_x_columns_mean,bce_x_columns_std
+tiny_v7_xcols_80_raw_IoU,original_split,original_training,Best_tiny_v7_xcols_80_raw_IoU.pt,,,95,95,0,0.9674761560448634,0.02087304483600715,0.9377335763555175,0.036648414886845115,0.8825954805628443,0.10975833557245913,6.5550694723420255,6.274237915145361,0.04469570795956411,0.09699301007621883
