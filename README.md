@@ -298,4 +298,3 @@ If result CSVs or selected figures are needed for reproducibility, consider comm
 ## Citation and External Code
 
 This project uses Meta's Segment Anything Model 2 codebase and pretrained SAM2 checkpoints. The U-Net ImageNet encoder experiments use `segmentation_models_pytorch`.
-
